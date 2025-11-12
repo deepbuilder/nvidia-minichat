@@ -16,6 +16,11 @@ dependencies = [
     "torch>=2.8.0",
     "uvicorn>=0.36.0",
     "wandb>=0.21.3",
+    # NVIDIA Megatron stack for distributed training
+    "megatron-core[dev]>=0.14.0",
+    "transformer-engine>=1.15.0",
+    "apex",  # NVIDIA's mixed precision library
+    "flash-attn>=2.6.0",  # FlashAttention for memory efficiency
 ]
 
 [build-system]
